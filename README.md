@@ -2,6 +2,8 @@
 
 A read-only Streamlit prototype for November 2026 bank-credit reconciliation, receivables ageing, and vendor payment recommendations.
 
+**Live App:** https://disha337-saffron-fde-assessment-app-gztkiq.streamlit.app/
+
 ## Features
 
 - Displays every November credit from Northstar and Coastal, including Meera's four separately supplied Northstar transactions.
