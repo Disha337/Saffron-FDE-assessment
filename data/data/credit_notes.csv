@@ -1,0 +1,4 @@
+CN No,Date,Customer Code,Against Invoice,Amount (incl GST),Reason,Approved By,Approval Status,Approval Source,Previous Approval Status,Approval Updated On
+CN-0041,2026-11-03,C10,INV-1020,11200,Damaged stock return,R. Shah (Sales Head),Approved,,,
+CN-0042,2026-11-04,C03,INV-0995,105000,Short supply per GRN 4471,"Meera Iyer (email approval, 2026-12-01)",Approved,Meera Iyer's email dated 1 December 2026; explicit approval for short supply against INV-0995,Unapproved (Approved By was blank),2026-12-01
+CN-0043,2026-11-05,C06,INV-1030,3150,Rate difference,R. Shah (Sales Head),Approved,,,

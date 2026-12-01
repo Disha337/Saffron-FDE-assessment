@@ -1,0 +1,36 @@
+Invoice Number,Invoice Date,Customer Name,GSTIN,Gross Invoice Amount,Approved Credit Notes,Receipts Allocated,Outstanding Balance,Credit Days Applied,Due Date,Days Overdue,Ageing Bucket,Source,Review Note
+INV-0988,2026-07-20,Vidarbha Trading Co,27AACFV4456B1ZB,39900.0,0.0,39900.0,0.0,30,2026-08-19,103,90+ days,Tally sales register,No
+INV-0995,2026-08-12,Metro FreshMart Retail Pvt Ltd,27AAICM5520D1ZP,525000.0,105000.0,420000.0,0.0,60,2026-10-11,50,31-60 days,Tally sales register,No
+INV-1002,2026-08-28,Metro FreshMart Retail Pvt Ltd,27AAICM5520D1ZP,315000.0,0.0,0.0,315000.0,60,2026-10-27,34,31-60 days,Tally sales register,No
+INV-1004,2026-09-03,Shree Balaji Traders,27AAJFS2231K1Z3,89250.0,0.0,0.0,89250.0,30,2026-10-03,58,31-60 days,Tally sales register,Shared GSTIN across distinct customer records; applied exact-name match terms (30 days) only; no merge; review payer identity
+INV-1007,2026-09-10,Konkan Distributors,27AAHFK7781L1ZM,67200.0,0.0,67200.0,0.0,30,2026-10-10,51,31-60 days,Tally sales register,No
+INV-1008,2026-09-18,Konkan Distributors,27AAHFK7781L1ZM,50400.0,0.0,50400.0,0.0,30,2026-10-18,43,31-60 days,Tally sales register,No
+INV-1009,2026-09-20,Nandi Foods Distribution,29AAFCN9034R1ZL,126000.0,0.0,126000.0,0.0,45,2026-11-04,26,1-30 days,Tally sales register,No
+INV-1011,2026-09-25,Vidarbha Trading Co,27AACFV4456B1ZB,23100.0,0.0,0.0,23100.0,30,2026-10-25,36,31-60 days,Tally sales register,No
+INV-1012,2026-10-01,Patil & Sons,27AAEFP6619M1ZR,73500.0,0.0,73500.0,0.0,30,2026-10-31,30,1-30 days,Tally sales register,No
+INV-1014,2026-10-03,Deccan Retail Chain Ltd,29AADCD3378H1ZF,262500.0,0.0,262250.0,250.0,60,2026-12-02,0,Not due,Tally sales register,No
+INV-1015,2026-10-06,Sai Krupa Enterprises,27AAMFS8812C1Z2,60480.0,0.0,60480.0,0.0,30,2026-11-05,25,1-30 days,Tally sales register,No
+INV-1017,2026-10-09,Kaveri Mart LLP,29ABDFK2201A1Z2,99750.0,0.0,0.0,99750.0,45,2026-11-23,7,1-30 days,Tally sales register,No
+INV-1018,2026-10-12,Godavari Agencies,27AAGFG1102P1ZG,84000.0,0.0,82320.0,1680.0,30,2026-11-11,19,1-30 days,Tally sales register,No
+INV-1020,2026-10-15,Ganesh Wholesale,27AALFG3390E1ZC,112000.0,11200.0,100800.0,0.0,30,2026-11-14,16,1-30 days,Tally sales register,No
+INV-1021,2026-10-18,Rajhans Distributors,30AAKFR7740G1Z9,42000.0,0.0,42000.0,0.0,30,2026-11-17,13,1-30 days,Tally sales register,No
+INV-1023,2026-10-20,Om Sai Supermarkets,27AANFO5528J1ZR,26250.0,0.0,11500.0,14750.0,30,2026-11-19,11,1-30 days,Tally sales register,No
+INV-1027,2026-10-22,Nandi Foods Distribution,29AAFCN9034R1ZL,63000.0,0.0,0.0,63000.0,45,2026-12-06,0,Not due,Tally sales register,No
+INV-1029,2026-10-26,Shree Balaji Traders,27AAJFS2231K1Z3,52500.0,0.0,0.0,52500.0,30,2026-11-25,5,1-30 days,Tally sales register,Shared GSTIN across distinct customer records; applied exact-name match terms (30 days) only; no merge; review payer identity
+INV-1030,2026-10-28,Patil & Sons,27AAEFP6619M1ZR,31500.0,3150.0,0.0,28350.0,30,2026-11-27,3,1-30 days,Tally sales register,No
+INV-1031,2026-11-02,Metro FreshMart Retail Pvt Ltd,27AAICM5520D1ZP,472500.0,0.0,0.0,472500.0,60,2027-01-01,0,Not due,Tally sales register,No
+INV-1032,2026-11-04,Deccan Retail Chain Ltd,29AADCD3378H1ZF,189000.0,0.0,188820.0,180.0,60,2027-01-03,0,Not due,Tally sales register,No
+INV-1033,2026-11-05,Konkan Distributors,27AAHFK7781L1ZM,22400.0,0.0,22400.0,0.0,30,2026-12-05,0,Not due,Tally sales register,No
+INV-1034,2026-11-06,Sai Krupa Enterprises,27AAMFS8812C1Z2,36750.0,0.0,0.0,36750.0,30,2026-12-06,0,Not due,Tally sales register,No
+INV-1035,2026-11-09,Ganesh Wholesale,27AALFG3390E1ZC,53760.0,0.0,0.0,53760.0,30,2026-12-09,0,Not due,Tally sales register,No
+INV-1036,2026-11-12,Rajhans Distributors,30AAKFR7740G1Z9,27300.0,0.0,27300.0,0.0,30,2026-12-12,0,Not due,Tally sales register,No
+INV-1038,2026-11-14,Godavari Agencies,27AAGFG1102P1ZG,44100.0,0.0,43218.0,882.0,30,2026-12-14,0,Not due,Tally sales register,No
+INV-1040,2026-11-18,Vidarbha Trading Co,27AACFV4456B1ZB,18900.0,0.0,0.0,18900.0,30,2026-12-18,0,Not due,Tally sales register,No
+INV-1041,2026-11-20,Kaveri Mart LLP,29ABDFK2201A1Z2,67200.0,0.0,0.0,67200.0,45,2027-01-04,0,Not due,Tally sales register,No
+INV-1043,2026-11-23,Nandi Foods Distribution,29AAFCN9034R1ZL,84000.0,0.0,0.0,84000.0,45,2027-01-07,0,Not due,Tally sales register,No
+INV-1045,2026-11-25,Om Sai Supermarkets,27AANFO5528J1ZR,15750.0,0.0,0.0,15750.0,30,2026-12-25,0,Not due,Tally sales register,No
+INV-1046,2026-11-26,Shree Balaji Traders,27AAJFS2231K1Z3,34650.0,0.0,0.0,34650.0,30,2026-12-26,0,Not due,Tally sales register,Shared GSTIN across distinct customer records; applied exact-name match terms (30 days) only; no merge; review payer identity
+NGP-0087,2026-10-30,Vidarbha Trading Co,27AACFV4456B1ZB,46200.0,0.0,46200.0,0.0,30,2026-11-29,1,1-30 days,Nagpur branch PDF,No
+NGP-0089,2026-11-03,Ganesh Wholesale,27AALFG3390E1ZC,57020.0,0.0,55020.0,2000.0,30,2026-12-03,0,Not due,Nagpur branch PDF,No
+NGP-0090,2026-11-10,Wardha Kirana Stores,27AABFW1234K1Z,21000.0,0.0,0.0,21000.0,,,,Terms unclear,Nagpur branch PDF,No customer-master match; credit terms unavailable
+NGP-0091,2026-11-16,Patil & Sons,27AAEFP6619M1ZR,31360.0,0.0,31360.0,0.0,30,2026-12-16,0,Not due,Nagpur scanned PDF (OCR),No
